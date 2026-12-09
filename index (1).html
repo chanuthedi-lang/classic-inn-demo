@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b3a">
+  <meta name="description" content="An independent website design concept for Classic Inn Motel in Granbury, Texas. Not an official motel website.">
+  <title>Classic Inn Motel | Granbury, Texas — Website Concept</title>
+  <style>
+    :root {
+      --navy: #102b3a;
+      --navy-2: #183d4d;
+      --ink: #19313b;
+      --muted: #64757a;
+      --cream: #f6f2e9;
+      --paper: #fffdf8;
+      --sand: #e8d9bd;
+      --gold: #d7a65b;
+      --coral: #df8068;
+      --line: rgba(25,49,59,.13);
+      --shadow: 0 22px 60px rgba(16,43,58,.13);
+      --radius: 22px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--cream); color: var(--ink); line-height: 1.6; }
+    a { color: inherit; }
+    .concept-bar { padding: 9px 18px; text-align: center; background: #f5dfbd; color: #65461e; font-size: 12px; font-weight: 750; letter-spacing: .04em; }
+    .wrap { width: min(1160px, calc(100% - 44px)); margin-inline: auto; }
+    header { position: sticky; top: 0; z-index: 20; background: rgba(255,253,248,.94); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+    .nav { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .brand-mark { width: 43px; height: 43px; border-radius: 14px; display: grid; place-items: center; color: var(--cream); background: var(--navy); box-shadow: 0 7px 18px rgba(16,43,58,.17); }
+    .brand-mark svg { width: 25px; height: 25px; }
+    .brand-name { display: block; color: var(--navy); font-family: Georgia, serif; font-size: 20px; line-height: 1.05; font-weight: 700; }
+    .brand-sub { display: block; margin-top: 4px; color: var(--muted); text-transform: uppercase; letter-spacing: .16em; font-size: 9px; font-weight: 800; }
+    .nav-links { display: flex; align-items: center; gap: 28px; }
+    .nav-links a { font-size: 13px; font-weight: 700; text-decoration: none; color: #41565e; transition: color .2s; }
+    .nav-links a:hover { color: var(--coral); }
+    .nav-cta, .button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 0; border-radius: 999px; padding: 13px 20px; background: var(--coral); color: white; font-size: 13px; font-weight: 800; text-decoration: none; box-shadow: 0 9px 22px rgba(223,128,104,.23); transition: transform .2s, box-shadow .2s, background .2s; }
+    .nav-cta:hover, .button:hover { transform: translateY(-2px); box-shadow: 0 13px 26px rgba(223,128,104,.3); background: #d66f57; }
+    .menu-button { display: none; border: 1px solid var(--line); width: 43px; height: 43px; border-radius: 13px; background: white; color: var(--navy); font-size: 22px; cursor: pointer; }
+    .hero { position: relative; overflow: hidden; background: var(--navy); color: var(--paper); }
+    .hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 78% 25%, rgba(215,166,91,.24), transparent 30%), radial-gradient(circle at 9% 95%, rgba(223,128,104,.17), transparent 33%); pointer-events: none; }
+    .hero-grid { position: relative; min-height: 610px; display: grid; grid-template-columns: .94fr 1.06fr; align-items: center; gap: 42px; padding-block: 70px 75px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: #f0c985; text-transform: uppercase; letter-spacing: .17em; font-size: 10px; font-weight: 850; }
+    .eyebrow::before { content: ""; width: 25px; height: 1px; background: currentColor; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { margin: 20px 0 18px; max-width: 580px; color: #fffaf0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(44px, 5.5vw, 70px); font-weight: 500; letter-spacing: -.045em; line-height: .99; }
+    .hero-copy { max-width: 490px; color: rgba(255,250,240,.76); font-size: 16px; line-height: 1.8; }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 13px; margin-top: 29px; }
+    .button.secondary { background: transparent; border: 1px solid rgba(255,255,255,.34); box-shadow: none; color: white; }
+    .button.secondary:hover { background: rgba(255,255,255,.1); }
+    .hero-note { margin-top: 22px; color: rgba(255,255,255,.49); font-size: 11px; }
+    .art-frame { position: relative; min-height: 410px; border: 1px solid rgba(255,255,255,.16); border-radius: 30px; overflow: hidden; background: linear-gradient(145deg, #244b59, #102b3a 68%); box-shadow: 0 28px 70px rgba(0,0,0,.25); }
+    .art-frame::before { content: ""; position: absolute; width: 320px; height: 320px; border-radius: 50%; right: 9%; top: 7%; background: radial-gradient(circle, #efc982 0 28%, rgba(239,201,130,.18) 29% 55%, transparent 56%); opacity: .95; }
+    .art-frame::after { content: ""; position: absolute; inset: auto 0 0; height: 43%; background: linear-gradient(0deg, rgba(5,23,31,.75), transparent); z-index: 2; }
+    .art-label { position: absolute; z-index: 4; left: 24px; bottom: 22px; color: white; }
+    .art-label strong { display: block; font-family: Georgia, serif; font-size: 25px; font-weight: 500; }
+    .art-label span { color: rgba(255,255,255,.72); font-size: 11px; letter-spacing: .13em; text-transform: uppercase; }
+    .motel-illustration { position: absolute; z-index: 1; left: 4%; right: 2%; bottom: 9%; width: 94%; height: 68%; }
+    .hero-stamp { position: absolute; z-index: 5; top: 22px; left: 22px; padding: 9px 13px; border: 1px solid rgba(255,255,255,.2); border-radius: 999px; color: #f2d6a7; background: rgba(9,29,39,.3); font-size: 10px; text-transform: uppercase; letter-spacing: .12em; }
+    .quick-info { background: var(--paper); border-bottom: 1px solid var(--line); }
+    .quick-grid { display: grid; grid-template-columns: repeat(3,1fr); }
+    .quick-item { display: flex; align-items: center; gap: 14px; padding: 23px 24px; border-right: 1px solid var(--line); }
+    .quick-item:first-child { padding-left: 0; }
+    .quick-item:last-child { border: 0; }
+    .quick-icon { flex: 0 0 42px; height: 42px; display: grid; place-items: center; border-radius: 14px; color: var(--navy); background: #f3e8d6; }
+    .quick-icon svg { width: 20px; height: 20px; }
+    .quick-item b { display: block; font-size: 13px; }
+    .quick-item small { display: block; margin-top: 2px; color: var(--muted); font-size: 11px; }
+    section { padding-block: 94px; }
+    .section-heading { max-width: 680px; margin-bottom: 40px; }
+    .section-heading .eyebrow { color: #ae7940; }
+    h2 { margin: 12px 0 14px; color: var(--navy); font-family: Georgia, serif; font-size: clamp(34px, 4vw, 48px); line-height: 1.08; font-weight: 500; letter-spacing: -.035em; }
+    .section-heading p { color: var(--muted); max-width: 590px; margin-bottom: 0; }
+    .feature-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+    .feature { min-height: 205px; padding: 25px; border: 1px solid var(--line); border-radius: var(--radius); background: rgba(255,253,248,.7); transition: transform .22s, box-shadow .22s; }
+    .feature:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+    .feature-icon { display: grid; place-items: center; width: 47px; height: 47px; margin-bottom: 22px; border-radius: 15px; color: #9a6538; background: #efe2ce; }
+    .feature-icon svg { width: 22px; height: 22px; }
+    .feature h3 { margin-bottom: 7px; color: var(--navy); font-size: 17px; }
+    .feature p { margin-bottom: 0; color: var(--muted); font-size: 13px; }
+    .stay-panel { background: #e9e2d5; }
+    .stay-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 60px; }
+    .room-art { position: relative; min-height: 390px; border-radius: 28px; overflow: hidden; background: linear-gradient(150deg, #d8c5a5, #a77b58); box-shadow: var(--shadow); }
+    .room-art .window { position: absolute; width: 42%; height: 55%; top: 12%; left: 10%; border: 11px solid #f6ead5; background: linear-gradient(135deg, #8eafaa, #d7d6bd 50%, #7b9b91); box-shadow: 8px 10px 20px rgba(51,40,28,.14); }
+    .room-art .wall { position: absolute; inset: 0 0 0 54%; background: linear-gradient(90deg, #ddc9aa, #f0e2ca); }
+    .room-art .bed { position: absolute; z-index: 2; left: 8%; right: 5%; bottom: 13%; height: 33%; border-radius: 18px 18px 9px 9px; background: linear-gradient(180deg, #f7f1e6 0 35%, #516d76 36% 100%); box-shadow: 0 18px 24px rgba(44,34,25,.2); transform: skewY(-2deg); }
+    .room-art .pillow { position: absolute; z-index: 3; width: 23%; height: 19%; bottom: 39%; left: 17%; border-radius: 9px; background: #f8f1e7; box-shadow: 0 5px 8px rgba(0,0,0,.08); transform: rotate(-4deg); }
+    .room-art .lamp { position: absolute; right: 13%; top: 28%; width: 60px; height: 120px; border-bottom: 7px solid #6f5540; }
+    .room-art .lamp::before { content: ""; position: absolute; top: 0; left: -8px; width: 76px; height: 48px; background: #e4b86e; clip-path: polygon(18% 0,82% 0,100% 100%,0 100%); }
+    .room-art .photo-tag { position: absolute; z-index: 4; right: 18px; bottom: 18px; padding: 8px 12px; border-radius: 999px; color: #fff; background: rgba(16,43,58,.72); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
+    .stay-copy h2 { max-width: 490px; }
+    .stay-copy p { color: #5e6b6d; }
+    .check-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 18px; padding: 0; margin: 26px 0 0; list-style: none; }
+    .check-list li { display: flex; align-items: flex-start; gap: 9px; color: #304c55; font-size: 13px; font-weight: 650; }
+    .check-list li::before { content: "✓"; display: inline-grid; place-items: center; flex: 0 0 19px; height: 19px; border-radius: 50%; color: #fff; background: #799083; font-size: 11px; }
+    .location-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 46px; align-items: stretch; }
+    .location-card { padding: 34px; border-radius: 25px; background: var(--navy); color: white; }
+    .location-card .eyebrow { color: #edc681; }
+    .location-card h2 { color: white; font-size: 38px; }
+    .location-card p { color: rgba(255,255,255,.68); font-size: 14px; }
+    .address-line { display: flex; align-items: flex-start; gap: 12px; margin: 24px 0; color: rgba(255,255,255,.9); font-size: 14px; }
+    .address-line svg { flex: 0 0 20px; color: #e5bd7c; }
+    .location-card .button { background: #e6bb78; color: #283b40; box-shadow: none; }
+    .map-panel { position: relative; overflow: hidden; min-height: 380px; border: 1px solid var(--line); border-radius: 25px; background-color: #e6e4d8; background-image: linear-gradient(30deg, transparent 46%, rgba(255,255,255,.75) 47% 50%, transparent 51%), linear-gradient(115deg, transparent 46%, rgba(255,255,255,.75) 47% 50%, transparent 51%), linear-gradient(rgba(135,160,146,.12) 1px, transparent 1px), linear-gradient(90deg, rgba(135,160,146,.12) 1px, transparent 1px); background-size: 180px 160px, 210px 180px, 34px 34px, 34px 34px; }
+    .map-road { position: absolute; width: 130%; height: 45px; left: -15%; top: 52%; transform: rotate(-17deg); border-block: 5px solid rgba(255,255,255,.9); background: #c3bba8; box-shadow: 0 0 0 1px rgba(80,90,80,.08); }
+    .map-road::after { content: ""; position: absolute; left: 0; right: 0; top: 18px; border-top: 2px dashed rgba(255,255,255,.8); }
+    .map-marker { position: absolute; z-index: 2; top: 40%; left: 49%; display: grid; place-items: center; width: 56px; height: 56px; border: 6px solid white; border-radius: 50% 50% 50% 8px; transform: rotate(-45deg); color: white; background: var(--coral); box-shadow: 0 10px 25px rgba(16,43,58,.22); }
+    .map-marker span { transform: rotate(45deg); font-size: 18px; }
+    .map-caption { position: absolute; z-index: 3; left: 22px; bottom: 20px; padding: 12px 16px; border-radius: 14px; background: rgba(255,253,248,.95); box-shadow: 0 7px 22px rgba(16,43,58,.08); }
+    .map-caption strong { display: block; color: var(--navy); font-size: 13px; }
+    .map-caption span { color: var(--muted); font-size: 11px; }
+    .contact-band { padding-block: 62px; background: #e7d7bd; }
+    .contact-inner { display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .contact-inner h2 { max-width: 600px; margin: 0; font-size: clamp(31px, 3.5vw, 42px); }
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .contact-actions .button { white-space: nowrap; }
+    .contact-actions .button.dark { background: var(--navy); box-shadow: none; }
+    footer { padding-block: 35px; background: #0b202b; color: rgba(255,255,255,.7); }
+    .footer-top { display: flex; justify-content: space-between; gap: 24px; align-items: center; padding-bottom: 25px; border-bottom: 1px solid rgba(255,255,255,.13); }
+    footer .brand-name { color: white; }
+    footer .brand-sub { color: rgba(255,255,255,.5); }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 21px; }
+    .footer-links a { text-decoration: none; font-size: 12px; }
+    .footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding-top: 20px; color: rgba(255,255,255,.42); font-size: 10px; }
+    .disclaimer { max-width: 650px; }
+    .fade-up { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s ease; }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } .fade-up { opacity: 1; transform: none; } }
+    @media (max-width: 850px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 34px; padding-block: 62px; }
+      .hero-copy { max-width: 640px; }
+      .art-frame { min-height: 360px; }
+      .stay-grid, .location-grid { grid-template-columns: 1fr; gap: 32px; }
+      .room-art { min-height: 330px; }
+      .contact-inner { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 650px) {
+      .wrap { width: min(100% - 30px, 1160px); }
+      .nav { min-height: 68px; }
+      .menu-button { display: block; }
+      .nav-cta { display: none; }
+      .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; padding: 20px 22px 24px; flex-direction: column; align-items: flex-start; gap: 18px; background: var(--paper); border-bottom: 1px solid var(--line); }
+      .nav-links.open { display: flex; }
+      .concept-bar { font-size: 10px; }
+      .hero-grid { min-height: auto; padding-block: 52px 56px; }
+      h1 { font-size: 48px; }
+      .hero-copy { font-size: 14px; }
+      .art-frame { min-height: 295px; border-radius: 22px; }
+      .art-frame::before { width: 240px; height: 240px; }
+      .quick-grid { grid-template-columns: 1fr; padding-block: 8px; }
+      .quick-item, .quick-item:first-child { padding: 14px 0; border-right: 0; border-bottom: 1px solid var(--line); }
+      .quick-item:last-child { border-bottom: 0; }
+      section { padding-block: 67px; }
+      .feature-grid { grid-template-columns: 1fr; }
+      .feature { min-height: 0; }
+      .check-list { grid-template-columns: 1fr; }
+      .location-card { padding: 27px; }
+      .map-panel { min-height: 285px; }
+      .footer-top, .footer-bottom { align-items: flex-start; flex-direction: column; }
+      .footer-links { gap: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Independent design concept · Not the official Classic Inn Motel website</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Classic Inn Motel home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19h18M5 19V9l7-5 7 5v10M9 19v-6h6v6M8 9h.01M16 9h.01"/><path d="M2 7h4M18 7h4"/></svg></span>
+        <span><span class="brand-name">Classic Inn</span><span class="brand-sub">Granbury · Texas</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#stay">The Stay</a><a href="#comforts">Room Comforts</a><a href="#location">Location</a>
+      </nav>
+      <a class="nav-cta" href="tel:+18175738874">Call the Motel <span aria-hidden="true">↗</span></a>
+      <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero" style="padding:0">
+      <div class="wrap hero-grid">
+        <div class="fade-up">
+          <span class="eyebrow">A simple place to pause</span>
+          <h1>Make yourself<br>at home in<br>Granbury.</h1>
+          <p class="hero-copy">A practical, easygoing motel stay just off U.S. Highway 377. Settle in, get comfortable, and enjoy convenient access to Granbury.</p>
+          <div class="hero-actions">
+            <a class="button" href="tel:+18175738874">Call to ask about a room <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="#stay">Explore the stay <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero-note">Room availability, rates and policies should be confirmed directly with the motel.</p>
+        </div>
+        <div class="art-frame fade-up" role="img" aria-label="Illustrated concept artwork of a roadside motel at sunset">
+          <span class="hero-stamp">Granbury, Texas</span>
+          <svg class="motel-illustration" viewBox="0 0 680 390" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M0 310 Q170 270 330 310 T680 300 V390 H0Z" fill="#173b45"/>
+            <path d="M42 196 L338 82 L644 196 V320 H42Z" fill="#eadfc9"/>
+            <path d="M25 198 L338 70 L661 198 L644 214 L338 101 L42 214Z" fill="#c98660"/>
+            <path d="M58 205 H628 V234 H58Z" fill="#d5c5a9"/>
+            <path d="M72 235 H615 V320 H72Z" fill="#c8b89c"/>
+            <path d="M72 235 H615 V249 H72Z" fill="#f0e4d0"/>
+            <g fill="#254c59"><rect x="98" y="253" width="73" height="67" rx="2"/><rect x="200" y="253" width="73" height="67" rx="2"/><rect x="302" y="253" width="73" height="67" rx="2"/><rect x="404" y="253" width="73" height="67" rx="2"/><rect x="506" y="253" width="73" height="67" rx="2"/></g>
+            <g fill="#efc982"><rect x="105" y="260" width="59" height="52"/><rect x="207" y="260" width="59" height="52"/><rect x="309" y="260" width="59" height="52"/><rect x="411" y="260" width="59" height="52"/><rect x="513" y="260" width="59" height="52"/></g>
+            <g stroke="#254c59" stroke-width="4"><path d="M134 260v52M236 260v52M338 260v52M440 260v52M542 260v52"/></g>
+            <path d="M0 321 H680" stroke="#e1c28a" stroke-width="4" opacity=".6"/>
+            <g fill="#d98668"><rect x="28" y="220" width="18" height="100"/><rect x="634" y="220" width="18" height="100"/></g>
+            <g fill="#e8d8b9"><path d="M12 220h50l-8-17H20Z"/><path d="M618 220h50l-8-17h-34Z"/></g>
+          </svg>
+          <div class="art-label"><strong>Classic Inn</strong><span>A welcoming stop in Hood County</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="quick-info">
+      <div class="wrap quick-grid">
+        <div class="quick-item"><span class="quick-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.3"/></svg></span><span><b>Granbury, Texas</b><small>1209 N Plaza Drive</small></span></div>
+        <div class="quick-item"><span class="quick-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v14H4z"/><path d="M4 8l8 6 8-6"/></svg></span><span><b>Speak with the motel</b><small>Call for current information</small></span></div>
+        <div class="quick-item"><span class="quick-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="9"/></svg></span><span><b>Convenient location</b><small>Just off U.S. Highway 377</small></span></div>
+      </div>
+    </div>
+
+    <section id="stay">
+      <div class="wrap">
+        <div class="section-heading fade-up"><span class="eyebrow">Your stay, made easy</span><h2>Simple comforts.<br>A convenient place to land.</h2><p>Whether you're passing through or spending time around Granbury, the essentials make all the difference.</p></div>
+        <div class="feature-grid">
+          <article class="feature fade-up"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 19V8m18 11V8M3 14h18M6 14V9a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v5M3 19h18"/></svg></span><h3>Ground-floor rooms</h3><p>Convenient room access, as described in the local visitor listing.</p></article>
+          <article class="feature fade-up"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M9 17h6"/></svg></span><h3>Everyday essentials</h3><p>Room details listed include a microwave, small refrigerator and private bathroom.</p></article>
+          <article class="feature fade-up"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 10h16M6 10V6h12v4M5 10v9m14-9v9M3 19h18M8 14h8"/></svg></span><h3>Room options</h3><p>Local visitor information lists king, queen and double bedding options. Please ask about current availability.</p></article>
+          <article class="feature fade-up"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 10a8 8 0 0 1 16 0M7 10a5 5 0 0 1 10 0M10 10a2 2 0 0 1 4 0M12 14v.01M5 19h14"/></svg></span><h3>Stay connected</h3><p>Wireless internet is listed among the property's amenities.</p></article>
+          <article class="feature fade-up"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 14h16M6 14V9h12v5M8 9V6h8v3M7 18h.01M17 18h.01"/><path d="M3 18h18"/></svg></span><h3>Start the morning</h3><p>Complimentary breakfast is listed by Visit Granbury. Confirm current service before your stay.</p></article>
+          <article class="feature fade-up"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/><path d="M17.5 4.5 20 2"/></svg></span><h3>Pet-friendly listing</h3><p>The local visitor listing describes the motel as pet-friendly. Ask about rules or fees.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stay-panel" id="comforts">
+      <div class="wrap stay-grid">
+        <div class="room-art fade-up" role="img" aria-label="Stylized illustration of a comfortable motel room"><div class="window"></div><div class="wall"></div><div class="lamp"></div><div class="bed"></div><div class="pillow"></div><span class="photo-tag">Illustrative room artwork</span></div>
+        <div class="stay-copy fade-up"><span class="eyebrow">The room essentials</span><h2>A comfortable base for your Granbury visit.</h2><p>Keep the important things close at hand. The property information published by Visit Granbury describes practical room features for a straightforward stay.</p><ul class="check-list"><li>Private bathroom</li><li>Microwave</li><li>Small refrigerator</li><li>Cable television</li><li>Wireless internet listed</li><li>Ground-floor access</li></ul></div>
+      </div>
+    </section>
+
+    <section id="location">
+      <div class="wrap location-grid">
+        <div class="location-card fade-up"><span class="eyebrow">Find your way</span><h2>Easy to find in Granbury.</h2><p>Classic Inn is listed just off U.S. Highway 377, with Granbury City Beach described by the local visitor listing as a short drive away.</p><div class="address-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.3"/></svg><span>1209 N Plaza Dr<br>Granbury, TX 76048, USA</span></div><a class="button" href="https://www.google.com/maps/search/?api=1&query=Classic+Inn+1209+N+Plaza+Dr+Granbury+TX+76048" target="_blank" rel="noopener">Get directions <span aria-hidden="true">↗</span></a></div>
+        <a class="map-panel fade-up" href="https://www.google.com/maps/search/?api=1&query=Classic+Inn+1209+N+Plaza+Dr+Granbury+TX+76048" target="_blank" rel="noopener" aria-label="Open directions to Classic Inn in Google Maps"><div class="map-road"></div><div class="map-marker"><span>⌖</span></div><div class="map-caption"><strong>Classic Inn · Granbury</strong><span>Tap to open directions in Google Maps</span></div></a>
+      </div>
+    </section>
+
+    <section class="contact-band" id="contact">
+      <div class="wrap contact-inner"><h2>Planning a stay? Get in touch directly.</h2><div class="contact-actions"><a class="button dark" href="tel:+18175738874">Call (817) 573-8874</a><a class="button" href="mailto:inquiry@classicinnmotelgranbury.us">Send an email ↗</a></div></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-top">
+        <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19h18M5 19V9l7-5 7 5v10M9 19v-6h6v6"/></svg></span><span><span class="brand-name">Classic Inn</span><span class="brand-sub">Granbury · Texas</span></span></a>
+        <div class="footer-links"><a href="#stay">The Stay</a><a href="#comforts">Room Comforts</a><a href="#location">Location</a><a href="tel:+18175738874">Call</a></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Classic Inn Motel · Concept preview</span><span class="disclaimer">Unofficial design concept created for demonstration only. Not affiliated with, operated by, or endorsed by Classic Inn Motel. Property details and contact information must be confirmed by the business before any public launch.</span></div>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.getElementById('menuButton');
+    const navLinks = document.getElementById('navLinks');
+    menuButton.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+      menuButton.textContent = isOpen ? '×' : '☰';
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Open navigation');
+      menuButton.textContent = '☰';
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const reveal = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          reveal.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.fade-up').forEach(el => reveal.observe(el));
+  </script>
+</body>
+</html>
